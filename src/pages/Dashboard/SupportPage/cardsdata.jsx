@@ -9,21 +9,21 @@ export const data = [
     id: 0,
     icon: <Phone className="text-blue-400 " size={40} />,
     title: "Address",
-    text: "P.O.BOX 45321 BOISE ,ID 83711",
+    text: "LAS VEGAS, NV  89178  ",
     label: "Average Response:2 min"
   },
   {
     id: 1,
     icon: <Mail className="text-green-400 w-8 h-7"size={40} />,
     title: "Phone Support",
-    text: "Call us at (208) 901-8884 ",
+    text: "Call us at (909) 248-3858 ",
     label: "24/7 Available"
   },
   {
     id: 2,
     icon: <MessageCircle className="text-purple-400 w-8 h-7"size={40} />,
     title: "Email Support",
-    text: "support@westerneagletransportinc.com",
+    text: "support@mci1imoinc.com",
     label: "Response within 4 hours"
   }
 ]
